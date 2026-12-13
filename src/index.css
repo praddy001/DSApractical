@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.4);
+}
+
+/* Prism.js Syntax Highlighting - VS Code / GitHub Dark Inspired */
+.code-theme-dark .token.comment,
+.code-theme-dark .token.prolog,
+.code-theme-dark .token.doctype,
+.code-theme-dark .token.cdata {
+  color: #6a737d;
+  font-style: italic;
+}
+
+.code-theme-dark .token.punctuation {
+  color: #cbd5e1;
+}
+
+.code-theme-dark .token.namespace {
+  opacity: 0.8;
+}
+
+.code-theme-dark .token.property,
+.code-theme-dark .token.tag,
+.code-theme-dark .token.boolean,
+.code-theme-dark .token.number,
+.code-theme-dark .token.constant,
+.code-theme-dark .token.symbol,
+.code-theme-dark .token.deleted {
+  color: #f97583;
+}
+
+.code-theme-dark .token.number,
+.code-theme-dark .token.boolean {
+  color: #79b8ff;
+}
+
+.code-theme-dark .token.selector,
+.code-theme-dark .token.attr-name,
+.code-theme-dark .token.string,
+.code-theme-dark .token.char,
+.code-theme-dark .token.builtin,
+.code-theme-dark .token.inserted {
+  color: #9ecbff;
+}
+
+.code-theme-dark .token.operator,
+.code-theme-dark .token.entity,
+.code-theme-dark .token.url,
+.code-theme-dark .language-css .token.string,
+.code-theme-dark .style .token.string {
+  color: #79b8ff;
+}
+
+.code-theme-dark .token.atrule,
+.code-theme-dark .token.attr-value,
+.code-theme-dark .token.keyword {
+  color: #c084fc;
+}
+
+.code-theme-dark .token.function,
+.code-theme-dark .token.class-name {
+  color: #b392f0;
+}
+
+.code-theme-dark .token.regex,
+.code-theme-dark .token.important,
+.code-theme-dark .token.variable {
+  color: #ffab70;
+}
+
+/* Prism.js Light Theme */
+.code-theme-light .token.comment,
+.code-theme-light .token.prolog,
+.code-theme-light .token.doctype,
+.code-theme-light .token.cdata {
+  color: #6e7781;
+  font-style: italic;
+}
+
+.code-theme-light .token.punctuation {
+  color: #24292f;
+}
+
+.code-theme-light .token.property,
+.code-theme-light .token.tag,
+.code-theme-light .token.boolean,
+.code-theme-light .token.number,
+.code-theme-light .token.constant,
+.code-theme-light .token.symbol,
+.code-theme-light .token.deleted {
+  color: #0550ae;
+}
+
+.code-theme-light .token.selector,
+.code-theme-light .token.attr-name,
+.code-theme-light .token.string,
+.code-theme-light .token.char,
+.code-theme-light .token.builtin,
+.code-theme-light .token.inserted {
+  color: #0a3069;
+}
+
+.code-theme-light .token.operator,
+.code-theme-light .token.entity,
+.code-theme-light .token.url {
+  color: #0550ae;
+}
+
+.code-theme-light .token.atrule,
+.code-theme-light .token.attr-value,
+.code-theme-light .token.keyword {
+  color: #8250df;
+}
+
+.code-theme-light .token.function,
+.code-theme-light .token.class-name {
+  color: #6639ba;
+}
+
+.code-theme-light .token.regex,
+.code-theme-light .token.important,
+.code-theme-light .token.variable {
+  color: #953800;
+}
+
+.glass-panel {
+  @apply bg-white/80 dark:bg-[#0f1626]/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80;
+}
